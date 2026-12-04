@@ -118,7 +118,7 @@
   @media (max-width: 480px) {
     .header-links .btn-sun { display: none; }
     .header-links .btn-contact { display: inline-flex; min-height: 44px; padding: 8px 14px; }
-    .header-links a.header-phone { flex: 1 1 100%; font-size: 1.5rem; }
+    .header-links a.header-phone { flex: 1 1 auto; font-size: 1.35rem; }
   }
 
   /* Hero: the mowed lawn */
@@ -251,9 +251,9 @@
   @media (min-width: 761px) { footer.site { padding-bottom: 40px; } }
 
   /* Mobile sticky bar */
-  .mobile-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: none; gap: 10px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: var(--paper); border-top: 1px solid var(--line); box-shadow: 0 -4px 16px rgba(0,0,0,0.08); }
-  .mobile-bar .btn { flex: 1; font-size: 1.1rem; padding: 10px 12px; min-height: 48px; }
-  .mobile-bar .btn-ghost { flex: 0 0 auto; }
+  .mobile-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: none; gap: 10px; flex-wrap: wrap; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: var(--paper); border-top: 1px solid var(--line); box-shadow: 0 -4px 16px rgba(0,0,0,0.08); }
+  .mobile-bar .btn { flex: 1 1 auto; font-size: 1.05rem; padding: 10px 12px; min-height: 48px; }
+  .mobile-bar .btn-ghost { flex: 1 1 auto; justify-content: center; }
   @media (max-width: 760px) { .mobile-bar { display: flex; } }
 
   /* Referral page */
@@ -339,7 +339,6 @@
    "image": "https://yardsteady.com/og-image.png",
    "logo": "https://yardsteady.com/apple-touch-icon.png",
    "email": "blambinvestmentsllc@gmail.com",
-   "telephone": "+1-832-895-1693",
    "description": "Weekly residential lawn mowing in Pearland, Manvel and Friendswood, Texas. Set weekly pricing, automatic billing, no contract and a 7-day re-mow guarantee.",
    "priceRange": "$40-$55 per week",
    "currenciesAccepted": "USD",
@@ -496,9 +495,7 @@
       <a href="#faq" class="hide-sm" onclick="showPage('home')">Questions</a>
       <a href="/referral" class="hide-sm" onclick="showPage('referral'); return false;">Referrals</a>
       <div class="header-contact">
-        <a href="tel:+18328951693" class="header-phone">(832) 895-1693</a>
-        <a href="tel:+18328951693" class="btn btn-ghost btn-contact">Call</a>
-        <a href="sms:+18328951693" class="btn btn-ghost btn-contact">Text us</a>
+        <a href="sms:+18328951693" class="header-phone">Text (832) 895-1693</a>
       </div>
       <button type="button" class="btn btn-sun" onclick="openModal('small','header')">Get my $20 mow</button>
     </nav>
@@ -520,10 +517,9 @@
             <button type="submit" class="btn btn-sun">Get my $20 first mow</button>
           </div>
           <p class="zip-msg" id="zipMsg" role="status"></p>
-          <p class="zip-help">Questions first? Call or text <a href="tel:+18328951693">(832) 895-1693</a></p>
+          <p class="zip-help">Questions first?</p>
           <div class="zip-contacts">
-            <a href="tel:+18328951693" class="btn btn-ghost btn-contact">Call</a>
-            <a href="sms:+18328951693" class="btn btn-ghost btn-contact">Text us</a>
+            <a href="sms:+18328951693" class="btn btn-ghost btn-contact">Text (832) 895-1693</a>
           </div>
         </form>
       </div>
@@ -647,7 +643,7 @@
         </div>
         <div class="promise-card">
           <h3>Cancel with one message</h3>
-          <p><a href="sms:+18328951693">Text us</a> or <a href="mailto:blambinvestmentsllc@gmail.com?subject=Cancel%20My%20Yard%20Steady%20Service">email us</a> with your name and address. Cancelled the same day, with no fee and no call.</p>
+          <p><a href="sms:+18328951693">Text us</a> or <a href="mailto:blambinvestmentsllc@gmail.com?subject=Cancel%20My%20Yard%20Steady%20Service">email us</a> with your name and address. Cancelled the same day, with no fee.</p>
         </div>
         <div class="promise-card">
           <h3>Locally owned</h3>
@@ -690,8 +686,7 @@
       <p>See what weekly service is like for twenty bucks. If it's not for you, cancel with one text.</p>
       <div class="actions">
         <button type="button" class="btn btn-sun" onclick="openModal('small','footer-cta')">Get my $20 first mow</button>
-        <a href="tel:+18328951693" class="btn btn-ghost">Call (832) 895-1693</a>
-        <a href="sms:+18328951693" class="btn btn-ghost">Text us</a>
+        <a href="sms:+18328951693" class="btn btn-ghost">Text (832) 895-1693</a>
       </div>
     </div>
   </section>
@@ -764,11 +759,7 @@
     <div>
       <strong style="color:#fff; font-family:var(--head); font-size:1.4rem;">Yard Steady</strong>
       <p>Weekly lawn mowing in Pearland, Manvel and Friendswood, TX.</p>
-      <p class="footer-phone"><a href="tel:+18328951693">(832) 895-1693</a></p>
-      <p class="footer-actions">
-        <a href="tel:+18328951693" class="btn btn-ghost btn-contact">Call</a>
-        <a href="sms:+18328951693" class="btn btn-ghost btn-contact">Text us</a>
-      </p>
+      <p class="footer-phone"><a href="sms:+18328951693">Text (832) 895-1693</a></p>
       <p class="small">© 2026 Yard Steady, a brand of BLambInvestments LLC.</p>
     </div>
     <nav aria-label="Footer">
@@ -781,8 +772,7 @@
 
 <div class="mobile-bar" id="mobileBar">
   <button type="button" class="btn btn-sun" onclick="openModal('small','mobile-bar')">Get my $20 first mow</button>
-  <a href="tel:+18328951693" class="btn btn-ghost btn-contact" aria-label="Call (832) 895-1693">Call</a>
-  <a href="sms:+18328951693" class="btn btn-ghost btn-contact" aria-label="Text (832) 895-1693">Text</a>
+  <a href="sms:+18328951693" class="btn btn-ghost btn-contact" aria-label="Text (832) 895-1693">Text (832) 895-1693</a>
 </div>
 
 <!-- SIGNUP -->
@@ -917,8 +907,7 @@
     var el = event.target && event.target.closest ? event.target.closest('a[href]') : null;
     if (!el) return;
     var href = el.getAttribute('href') || '';
-    if (href.indexOf('tel:') === 0) track('call_click', { link_url: href });
-    else if (href.indexOf('sms:') === 0) track('text_click', { link_url: href });
+    if (href.indexOf('sms:') === 0) track('text_click', { link_url: href });
   });
 
   /* Zip check */

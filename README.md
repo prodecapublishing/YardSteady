@@ -57,7 +57,7 @@ Make sure this inbox is actually set up before launch. Appears in:
 ### 4. Business Name / Branding
 Business name is **Yard Steady** (BLambInvestments LLC d/b/a Yard Steady). If it changes again, search for `Yard Steady` and update all instances.
 
-The public phone number is **(832) 895-1693** (`tel:+18328951693` / `sms:+18328951693`). The nav uses the Yard Steady wordmark. GA4 measurement ID `G-SV2DYD9QR9` is installed in `index.html`. `/referral` is the same page as `/?page=referral` (`referral/index.html` is a copy of `index.html`). `/crew` redirects to the homepage and is not in the sitemap.
+The public number is **(832) 895-1693**, text only (`sms:+18328951693`). The nav uses the Yard Steady wordmark. GA4 measurement ID `G-SV2DYD9QR9` is installed in `index.html`. `/referral` is the same page as `/?page=referral` (`referral/index.html` is a copy of `index.html`). `/crew` redirects to the homepage and is not in the sitemap.
 
 ---
 
