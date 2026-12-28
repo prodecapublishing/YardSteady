@@ -29,9 +29,9 @@ Review/manage these at [dashboard.stripe.com/payment-links](https://dashboard.st
 ---
 
 ### 2. Referral Program (manual — no third-party platform)
-Referrals are tracked manually, not through an affiliate SaaS tool or a personalized link. Each referrer gets a free, self-service "referral code" — **first name + house number**, e.g. `Brad3314` for Brad at 3314 Whatever St. No database, no signup flow, no Tolt/Rewardful subscription.
+Referrals are tracked manually, not through an affiliate SaaS tool or a personalized link. Each referrer gets a free, self-service "referral code" — **first name + house number**, e.g. `Alex3314` for a customer whose first name and house number make that code. No database, no signup flow, no Tolt/Rewardful subscription.
 
-1. Give existing customers their code (e.g. `Brad3314`) — they just tell it to a neighbor or text it to them. There's no personalized link; the neighbor types the code into the "Referral Code" field on the signup form.
+1. Give existing customers their code (e.g. `Alex3314`) — they just tell it to a neighbor or text it to them. There's no personalized link; the neighbor types the code into the "Referral Code" field on the signup form.
 2. The code comes through to you as part of their submitted signup info (see section 1 above) — no Stripe field needed since you're texting the payment link yourself after reviewing the request.
 3. Log new signups + the referral code into `Yard_Steady_Referral_Tracker.xlsx` (in the Drive folder) — keep a lookup of code → referrer's actual name/address there so codes stay traceable to a real person even if two people share a first name (the house number disambiguates). It has tabs for the Referral Log, a Referrer Summary (auto-counts + totals per referrer), and Credits Applied.
 4. Once a referred customer's payment has gone through, apply a credit to the referrer's account using Stripe's **Customer Balance** feature (Dashboard → Customer → Balance → add a negative balance). Suggested credit: one week free ($45 or $60, matching their own plan).
@@ -57,7 +57,7 @@ Make sure this inbox is actually set up before launch. Appears in:
 ### 4. Business Name / Branding
 Business name is **Yard Steady** (BLambInvestments LLC d/b/a Yard Steady). If it changes again, search for `Yard Steady` and update all instances.
 
-The public number is **(832) 895-1693**, text only (`sms:+18328951693`). The nav uses the Yard Steady wordmark. GA4 measurement ID `G-SV2DYD9QR9` is installed in `index.html`. `/referral` is the same page as `/?page=referral` (`referral/index.html` is a copy of `index.html`). `/crew` redirects to the homepage and is not in the sitemap.
+The public number is **(346) 676-8889**, call `tel:+13466768889` or text `sms:+13466768889`. The nav uses the Yard Steady wordmark. GA4 measurement ID `G-SV2DYD9QR9` is installed in `index.html`. `/referral` is the same page as `/?page=referral` (`referral/index.html` is a copy of `index.html`). `/crew` redirects to the homepage and is not in the sitemap.
 
 ---
 
@@ -102,7 +102,7 @@ phone: (832) 555-1234
 address: 123 Maple St, Pearland TX
 plan: Standard — $45/wk + tax
 preferred_start_date: Sat, Oct 4
-referral_code: Brad3314
+referral_code: Alex3314
 ```
 
 (A custom quote submission comes through the same way, tagged `request_type: Custom Quote`, with `notes` in place of `plan`/`preferred_start_date`.)
@@ -178,7 +178,7 @@ To add a new city once it's actually live, update the hero badge, the `SERVICE_Z
 | Item | Value |
 |------|-------|
 | Email | hello@yardsteady.com |
-| Phone | (832) 895-1693 |
+| Phone | (346) 676-8889 |
 | Service area | Pearland · Manvel · Friendswood, TX (League City · Alvin · Clear Lake coming soon) |
 | Plans | $45/wk (standard) · $60/wk (large) |
 | Referral credit | One week free per referral, applied manually via Stripe Customer Balance — capped at $600/year per referrer (IRS 1099 threshold) |
